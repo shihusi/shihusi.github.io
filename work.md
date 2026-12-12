@@ -4,7 +4,11 @@ layout: work
 slug: /work
 selected:
   - title: Robots’ Last Exam
+    invitation: Come build with us
+    contribute: https://robots-last-exam.com/contribute/
+    credit: "[Project] co-lead"
     url: https://robots-last-exam.com/
+    paper: https://arxiv.org/abs/2612.04318
   - title: uni-robot-agent (UAHarness)
     credit: "[Project] core contributor"
     full_authors: Jiarui Yuan, Yuxin Zuo, Xiaoyu Huang, Wenbo Zhang, Kwanyoung Park, Junlin Yang, Tianxiang Zhang, Ruoqu Chen, Yutao Ouyang, Bingxiang He, Xingtai Lv, Hongjin Wu, Jiajun Liu, Jiahao Zhao, Tianwei Luo, Haozhan Li, Cheng Qian, Jiaxin Ge, Huan-ang Gao, Kaisen Yang, Jiaqi Deng, Qixin Xu, Siqiao Huang, Bowen Zhou, Mengdi Xu, Zhiyuan Liu, Pieter Abbeel, Ning Ding

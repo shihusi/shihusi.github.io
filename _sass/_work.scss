@@ -45,6 +45,7 @@
     a { font-size: inherit; }
   }
   a { font: 500 1.15rem/1.35 var(--title-font); }
+  a.work-invitation { display: inline-block; margin-inline-start: .4em; font-size: .9rem; font-weight: 700; }
 }
 
 .work-rain-word,

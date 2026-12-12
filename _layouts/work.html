@@ -23,7 +23,10 @@ layout: default
     <ul>
       {% for project in page.selected %}
         <li>
-          <a class="work-project-title" href="{{ project.url | escape }}">{{ project.title | escape }}</a>
+          <div>
+            <a class="work-project-title" href="{{ project.url | escape }}">{{ project.title | escape }}</a>
+            {% if project.invitation %}<a class="work-invitation" href="{{ project.contribute | escape }}">{{ project.invitation | escape }}</a>{% endif %}
+          </div>
           <span class="work-project-links">
             <a href="{{ project.url | escape }}" aria-label="{{ project.title | escape }} website">Web</a>{% if project.paper %}
             <span aria-hidden="true">·</span>
