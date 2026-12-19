@@ -437,7 +437,7 @@
       const destinations = [], completions = [], original = sources.slice();
       const rows = Array.from(work.querySelectorAll("li"));
       const settledLetters = [];
-      work.querySelectorAll(".work-project-title, .work-project-links > *").forEach(link => {
+      work.querySelectorAll(".work-project-title, .work-invitation, .work-project-links > *").forEach(link => {
         const row = rows.indexOf(link.closest("li"));
         const title = link.textContent;
         if (link.matches("a:not([aria-label])")) link.setAttribute("aria-label", title);
